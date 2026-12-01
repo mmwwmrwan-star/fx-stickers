@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مصنع ملصقات مميزة</title>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #080808;
+      color: white;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      padding: 25px 18px;
+    }
+
+    .logo {
+      width: 90px;
+      height: 90px;
+      margin: 15px auto;
+      border-radius: 25px;
+      background: linear-gradient(135deg, #ff1744, #8b0000);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      font-weight: bold;
+      box-shadow: 0 0 30px rgba(255, 23, 68, 0.35);
+    }
+
+    h1 {
+      text-align: center;
+      margin: 15px 0 5px;
+      font-size: 25px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      width: 100%;
+      padding: 18px;
+      margin: 10px 0;
+      border: 0;
+      border-radius: 16px;
+      background: #151515;
+      color: white;
+      font-size: 17px;
+      cursor: pointer;
+      text-align: right;
+    }
+
+    .button:hover {
+      background: #222;
+    }
+
+    .ai {
+      background: linear-gradient(135deg, #e60032, #8b001f);
+    }
+
+    .icon {
+      margin-left: 10px;
+      font-size: 22px;
+    }
+
+    .vip {
+      border: 1px solid #e60032;
+    }
+
+    .footer {
+      text-align: center;
+      color: #666;
+      margin-top: 35px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="logo">FX</div>
+
+    <h1>مصنع ملصقات مميزة</h1>
+    <div class="subtitle">ذكاء اصطناعي لصناعة ملصقاتك</div>
+
+    <button class="button ai" onclick="createSticker()">
+      🤖 إنشاء ملصق بالذكاء الاصطناعي
+    </button>
+
+    <button class="button">
+      🎨 حزم الملصقات
+    </button>
+
+    <button class="button">
+      🔥 الملصقات الأكثر استخدامًا
+    </button>
+
+    <button class="button">
+      📊 الإحصائيات
+    </button>
+
+    <button class="button vip">
+      👑 عضوية VIP
+    </button>
+
+    <div class="footer">
+      مصنع ملصقات مميزة © 2026
+    </div>
+
+  </div>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+
+    tg.ready();
+    tg.expand();
+
+    function createSticker() {
+      tg.showAlert("ميزة إنشاء الملصقات بالذكاء الاصطناعي قادمة 🤖");
+    }
+  </script>
+
+</body>
+</html>
